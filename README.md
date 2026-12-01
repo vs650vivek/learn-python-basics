@@ -94,6 +94,12 @@ python examples/02_variables_and_data_types.py
 
 ---
 
+## 📜 License
+
+This course is free to use, share and adapt under the [MIT License](LICENSE).
+
+---
+
 ## 🤝 Contributing
 
 Found a mistake or have an idea for a better example? Open an issue or a pull request. Suggestions are welcome!
